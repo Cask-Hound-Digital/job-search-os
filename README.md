@@ -102,6 +102,10 @@ Join Muse, then redeem code `CUDHW0` within 48 hours. On mobile, use Settings > 
 
 No. The core workflow works with web search, employer career pages, ATS boards, target-company checks, hiring signals, and your tracker. LinkedIn access can improve discovery of LinkedIn-only jobs and posts and can help identify hiring managers, but it is optional. If you choose to connect LinkedIn or use a logged-in browser, use the assistant's secure sign-in flow and never paste your password in chat. The assistant drafts outreach; you send LinkedIn messages yourself unless you explicitly authorize a specific send through an approved tool.
 
+### Will it change my resume format?
+
+No, not by default. Tailored copies are built from your uploaded master resume and should preserve its layout. If your layout fails ATS text extraction, the assistant should show the problem and propose the smallest ATS-clean rebuild, not silently convert you to someone else's format.
+
 ### What job boards does it search?
 
 Job Search OS is not a crawler or a job board. It is a set of instructions for your AI assistant. The default setup tells the assistant to search LinkedIn, Indeed, Dice, Built In, Ladders, and remote boards such as DailyRemote, Jobspresso, Working Nomads, and Dynamite Jobs. It also checks employer career pages and ATS boards for target and watch-list companies, scans LinkedIn and X hiring signals, and can monitor a connected job-search mailbox.
