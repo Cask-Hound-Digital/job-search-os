@@ -68,7 +68,7 @@ Muse submits only after you approve the role and, when tailoring is used, the ta
 Tailoring rules:
 
 - The master resume never changes without approval.
-- Layout stays in the user's master format by default. A new format is proposed only if ATS extraction fails or the user asks for a redesign.
+- Layout stays in the user's master format by default. An optional reference reformat is available in `templates/resume-format.md`; it is proposed only if ATS extraction fails or the user asks for a redesign, and it needs approval before becoming a new master.
 - Tailored copies may adjust summary, expertise, and achievements.
 - Professional experience is not rewritten to match a posting.
 - Nothing false is added.
@@ -163,7 +163,7 @@ No. The core workflow works with web search, employer career pages, ATS boards, 
 
 ### Will it change my resume format?
 
-No, not by default. Tailored copies are built from your uploaded master resume and should preserve its layout. If your layout fails ATS text extraction, the assistant should show the problem and propose the smallest ATS-clean rebuild, not silently convert you to someone else's format.
+No, not by default. Tailored copies are built from your uploaded master resume and should preserve its layout. If you want a cleaner senior-leader format, the assistant can optionally reformat into the reference layout in `templates/resume-format.md`, preserving your content and showing you the result first. If your layout fails ATS text extraction, the assistant should show the problem and propose the smallest ATS-clean rebuild, not silently convert you to someone else's format.
 
 ### What job boards does it search?
 
