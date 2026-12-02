@@ -148,6 +148,12 @@ Rules:
 
 It was built and tested with Muse. It should adapt to another AI assistant if that assistant can browse or search the web, keep files and long-term notes, run scheduled checks or reminders, create documents, and respect approval gates. Dotz, Grokbot, and Duet have not been tested with this package. Use `PORTABILITY.md` to map Muse-specific steps to the other tool before relying on it.
 
+### What job boards does it search?
+
+Job Search OS is not a crawler or a job board. It is a set of instructions for your AI assistant. The default setup tells the assistant to search LinkedIn, Indeed, Dice, Built In, Ladders, and remote boards such as DailyRemote, Jobspresso, Working Nomads, and Dynamite Jobs. It also checks employer career pages and ATS boards for target and watch-list companies, scans LinkedIn and X hiring signals, and can monitor a connected job-search mailbox.
+
+Job boards are discovery only. A role is not surfaced as verified until the assistant checks the employer's own posting. Sources can be changed during onboarding. If the assistant cannot access a board or source, it should say coverage is limited instead of pretending the search was complete.
+
 ### Will this set up the same process for someone else?
 
 It sets up the same process, not the same history. Each person still needs their own resume, target rules, compensation floor, location limits, answer library, contacts, and judgment calls.
