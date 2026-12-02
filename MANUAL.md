@@ -148,6 +148,10 @@ Rules:
 
 It was built and tested with Muse. It should adapt to another AI assistant if that assistant can browse or search the web, keep files and long-term notes, run scheduled checks or reminders, create documents, and respect approval gates. Dotz, Grokbot, and Duet have not been tested with this package. Use `PORTABILITY.md` to map Muse-specific steps to the other tool before relying on it.
 
+### Do I need a paid Muse account?
+
+No. The reference workflow was built and tested with a free Muse account. A paid plan is not required to use these instructions. Free usage limits can affect scan frequency and drafting volume; if you hit limits, reduce the schedule or consider a paid plan.
+
 ### What job boards does it search?
 
 Job Search OS is not a crawler or a job board. It is a set of instructions for your AI assistant. The default setup tells the assistant to search LinkedIn, Indeed, Dice, Built In, Ladders, and remote boards such as DailyRemote, Jobspresso, Working Nomads, and Dynamite Jobs. It also checks employer career pages and ATS boards for target and watch-list companies, scans LinkedIn and X hiring signals, and can monitor a connected job-search mailbox.
