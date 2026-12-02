@@ -4,6 +4,10 @@
 
 This manual explains the job-search system in plain language. The companion file, `SETUP_INSTRUCTIONS.md`, is the Muse version and reference implementation. Job Search OS was built and tested with Muse, but the workflow is designed to adapt to other AI assistants with browsing, files, memory, scheduling, and connector access. Those other tools have not been tested with this package. This manual is for the human who wants to understand what the assistant will do, what it will not do, and where approval still matters.
 
+## Scope
+
+Job Search OS is optimized for tech and marketing roles, especially digital, web, growth, product marketing, GTM, marketing technology, and AI transformation roles. It can be adapted to other roles and industries. The operating system stays the same: verify on the employer site, screen consistently, track every outcome, prepare truthful packages, and close the outreach loop. The inputs change: target titles, remit screens, boards and lists, proof points, and interview-prep topics should be replaced for the user's field during onboarding.
+
 ## The core idea
 
 A good job-search agent is not a bulk applier. It is a disciplined chief of staff for the search.
