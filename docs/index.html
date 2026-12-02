@@ -21,6 +21,7 @@
     .button { display: inline-block; padding: 12px 16px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; }
     .button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
     code { background: color-mix(in srgb, var(--accent) 14%, transparent); padding: 2px 6px; border-radius: 6px; }
+    .support-video { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); margin: 16px 0; background: #000; }
     footer { color: var(--muted); margin-top: 42px; font-size: 14px; }
   </style>
 </head>
@@ -67,6 +68,16 @@
       <li>Approve your screens and outreach rules.</li>
       <li>Let your assistant run the scheduled checks and report only what matters.</li>
     </ol>
+    <section class="card" id="support">
+      <h2>Support the project</h2>
+      <video class="support-video" src="assets/muse-support-video.mp4" poster="assets/muse-support-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Short animated Muse support video"></video>
+      <p>If Job Search OS saves you time or helps you run a cleaner search, you can support the work with a coffee or by joining Muse with the invite shared here.</p>
+      <div class="actions">
+        <a class="button secondary" href="https://www.buymeacoffee.com/roadrashtx">Buy me a coffee</a>
+        <a class="button secondary" href="https://muse.ai/join">Join Muse</a>
+      </div>
+      <p>New to Muse? Join at <a href="https://muse.ai/join">muse.ai/join</a> and redeem code <strong>CUDHW0</strong> in Settings within 48 hours of joining. The invite says both people get 1 billion Muse tokens when redemption succeeds; Muse shows current eligibility and terms during redemption. On mobile, use Settings &gt; Redeem token. On the web, use Settings &gt; General &gt; Usage &gt; Redeem invite code when available.</p>
+    </section>
     <footer>Built and tested with Muse. Designed to adapt to other AI assistants, not yet tested there. Built for people who want help with the search without giving up judgment, privacy, or truthfulness.</footer>
   </main>
 </body>
