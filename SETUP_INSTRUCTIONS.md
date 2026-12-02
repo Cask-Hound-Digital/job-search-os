@@ -105,6 +105,11 @@ approval for that specific action.
   avoid (for example agencies, staffing firms, early-stage startups)?
 - Is there anything on the resume that is outdated or that you want
   reworded before it is used anywhere?
+- Resume format choice: keep your uploaded layout as the master, or
+  optionally reformat into the reference ATS-clean layout in
+  `templates/resume-format.md`? The default is to keep your layout. A
+  reformat is content-preserving and needs your approval before it
+  becomes a new master.
 
 ### 1C. What you are looking for
 
@@ -425,10 +430,16 @@ tailored resume is a per-application copy built from the master.
 **Layout rule.** Preserve the uploaded master's layout by default:
 section order, headings, fonts, spacing, and page-count target stay
 the user's unless the user approves a redesign. Do not convert the
-resume to a reference layout. If the uploaded layout fails ATS text
-extraction, show the extraction problem and propose the smallest
-ATS-clean rebuild that preserves the user's content and section order
-as closely as possible. A redesigned master requires user approval.
+resume to a reference layout silently. An optional reference reformat
+is available in `templates/resume-format.md`, adapted from the
+`job_search_agent` resume template structure. Offer it when the user
+asks for a cleaner senior-leader format or when ATS extraction fails.
+The reformat must preserve the user's content, dates, titles, metrics,
+and claims; show the result before treating it as a new master. If
+the uploaded layout fails ATS text extraction, show the extraction
+problem and propose the smallest ATS-clean rebuild that preserves the
+user's content and section order as closely as possible. A redesigned
+master requires user approval.
 
 **Headline rule.** Copy the role title from the posting title field or
 headline. The tailored headline leads with that exact title. A default
