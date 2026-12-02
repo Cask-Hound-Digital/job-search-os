@@ -68,6 +68,7 @@ Muse submits only after you approve the role and, when tailoring is used, the ta
 Tailoring rules:
 
 - The master resume never changes without approval.
+- Layout stays in the user's master format by default. A new format is proposed only if ATS extraction fails or the user asks for a redesign.
 - Tailored copies may adjust summary, expertise, and achievements.
 - Professional experience is not rewritten to match a posting.
 - Nothing false is added.
@@ -159,6 +160,10 @@ Join Muse, then redeem code `CUDHW0` within 48 hours. On mobile, use Settings > 
 ### Do I need to give it access to my LinkedIn account?
 
 No. The core workflow works with web search, employer career pages, ATS boards, target-company checks, hiring signals, and your tracker. LinkedIn access can improve discovery of LinkedIn-only jobs and posts and can help identify hiring managers, but it is optional. If you choose to connect LinkedIn or use a logged-in browser, use the assistant's secure sign-in flow and never paste your password in chat. The assistant drafts outreach; you send LinkedIn messages yourself unless you explicitly authorize a specific send through an approved tool.
+
+### Will it change my resume format?
+
+No, not by default. Tailored copies are built from your uploaded master resume and should preserve its layout. If your layout fails ATS text extraction, the assistant should show the problem and propose the smallest ATS-clean rebuild, not silently convert you to someone else's format.
 
 ### What job boards does it search?
 
