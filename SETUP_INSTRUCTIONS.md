@@ -14,6 +14,14 @@ or Duet, but those tools have not been tested with this package. If you
 use another assistant, read `PORTABILITY.md` first and map Muse-specific
 steps to that tool's equivalent features before relying on the setup.
 
+Scope note: this reference workflow is optimized for tech and marketing
+roles, especially digital, web, growth, product marketing, GTM,
+marketing technology, and AI transformation roles. It can be adapted to
+other roles and industries. During onboarding, replace the target
+titles, remit screens, boards and lists, proof points, and
+interview-prep topics for the user's field. Keep the verification,
+tracking, approval, and closeout rules unchanged.
+
 No other agents, no shared repos, no group chats are involved. Everything
 here is done by Muse alone, inside your own Muse account. Muse covers
 all three lanes a multi-agent setup might split: ATS and employer-site
