@@ -6,6 +6,10 @@ Job Search OS is an AI agent playbook for people who want leverage in a job hunt
 
 Built and tested with Muse. Designed to adapt to other AI assistants with browsing, files, memory, scheduling, and connector access, such as Dotz, Grokbot, or Duet. Those tools have not been tested with this package. See [PORTABILITY.md](PORTABILITY.md).
 
+## Who this is for
+
+Job Search OS is optimized for tech and marketing roles, especially digital, web, growth, product marketing, GTM, marketing technology, and AI transformation roles. The workflow can be adapted to other roles and industries, but the examples, sources, and screening language lean tech and marketing. For another field, replace the target titles, remit screens, boards and lists, proof points, and interview-prep topics during onboarding.
+
 ## Start here
 
 1. Read [MANUAL.md](MANUAL.md) for the human version.
