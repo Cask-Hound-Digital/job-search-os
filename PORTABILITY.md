@@ -4,6 +4,10 @@ Job Search OS was built and tested with Muse. The workflow is designed to be por
 
 Use this file before adapting `SETUP_INSTRUCTIONS.md` to another assistant.
 
+## Muse account note
+
+A paid Muse account is not required for the Muse reference setup. The reference workflow was built and tested with a free Muse account. Free usage limits can affect scan frequency and drafting volume. Other assistants have their own limits and pricing.
+
 ## Role scope
 
 Job Search OS is optimized for tech and marketing roles, especially digital, web, growth, product marketing, GTM, marketing technology, and AI transformation roles. It can be adapted to other roles and industries. Keep the verification, tracking, approval, and closeout rules. Replace the target titles, remit screens, boards and lists, proof points, and interview-prep topics for the user's field.
