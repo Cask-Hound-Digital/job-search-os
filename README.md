@@ -1,5 +1,9 @@
 # Job Search OS
 
+<p align="center">
+  <img src="docs/assets/job-search-os-hero.gif" alt="Job Search OS animated hero: a radar finds a match and moves it through verify, screen, package, and close loop" width="100%">
+</p>
+
 **Stop spraying applications. Run the search like a system.**
 
 Job Search OS is an AI agent playbook for people who want leverage in a job hunt without giving up judgment, privacy, or truthfulness. Your assistant searches widely, verifies narrowly, tracks everything, prepares application packages for approval, drafts outreach, and stays silent when there is nothing worth your time.
@@ -111,6 +115,12 @@ No, not by default. Tailored copies are built from your uploaded master resume a
 Job Search OS is not a crawler or a job board. It is a set of instructions for your AI assistant. The default setup tells the assistant to search LinkedIn, Indeed, Dice, Built In, Ladders, and remote boards such as DailyRemote, Jobspresso, Working Nomads, and Dynamite Jobs. It also checks employer career pages and ATS boards for target and watch-list companies, scans LinkedIn and X hiring signals, and can monitor a connected job-search mailbox.
 
 Job boards are discovery only. A role is not surfaced as verified until the assistant checks the employer's own posting. Sources can be changed during onboarding. If the assistant cannot access a board or source, it should say coverage is limited instead of pretending the search was complete.
+
+## Support the project
+
+If Job Search OS saves you time or helps you run a cleaner search, you can support the work here:
+
+<a href="https://www.buymeacoffee.com/roadrashtx"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48"></a>
 
 ## License
 
