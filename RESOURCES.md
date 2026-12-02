@@ -1,6 +1,6 @@
 # Job Search Resources Reviewed for Incorporation
 
-Job-search resources reviewed to see what other websites, repos, boards, lists, or tools were doing that could be incorporated into a disciplined AI-assisted job-search system.
+Job-search resources reviewed to see what other websites, repos, boards, lists, or tools were doing that could be incorporated into a disciplined AI-assisted job-search system. This list leans tech and marketing. For another field, keep the verification and tracking patterns and swap in the boards, lists, and communities that fit that field.
 
 ## How to use this list with an AI job agent
 
