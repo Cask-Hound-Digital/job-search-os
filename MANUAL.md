@@ -152,6 +152,14 @@ It was built and tested with Muse. It should adapt to another AI assistant if th
 
 No. The reference workflow was built and tested with a free Muse account. A paid plan is not required to use these instructions. Free usage limits can affect scan frequency and drafting volume; if you hit limits, reduce the schedule or consider a paid plan.
 
+### I have never used Muse. How do I redeem the invite code?
+
+Join Muse, then redeem code `CUDHW0` within 48 hours. On mobile, use Settings > Redeem token. On the web, use Settings > General > Usage > Redeem invite code when available. Opening the join link alone does not redeem the code; the redemption result confirms whether it was accepted.
+
+### Do I need to give it access to my LinkedIn account?
+
+No. The core workflow works with web search, employer career pages, ATS boards, target-company checks, hiring signals, and your tracker. LinkedIn access can improve discovery of LinkedIn-only jobs and posts and can help identify hiring managers, but it is optional. If you choose to connect LinkedIn or use a logged-in browser, use the assistant's secure sign-in flow and never paste your password in chat. The assistant drafts outreach; you send LinkedIn messages yourself unless you explicitly authorize a specific send through an approved tool.
+
 ### What job boards does it search?
 
 Job Search OS is not a crawler or a job board. It is a set of instructions for your AI assistant. The default setup tells the assistant to search LinkedIn, Indeed, Dice, Built In, Ladders, and remote boards such as DailyRemote, Jobspresso, Working Nomads, and Dynamite Jobs. It also checks employer career pages and ATS boards for target and watch-list companies, scans LinkedIn and X hiring signals, and can monitor a connected job-search mailbox.
