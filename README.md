@@ -1,0 +1,85 @@
+# Job Search OS
+
+**Stop spraying applications. Run the search like a system.**
+
+Job Search OS is an AI agent playbook for people who want leverage in a job hunt without giving up judgment, privacy, or truthfulness. Your assistant searches widely, verifies narrowly, tracks everything, prepares application packages for approval, drafts outreach, and stays silent when there is nothing worth your time.
+
+Built and tested with Muse. Designed to adapt to other AI assistants with browsing, files, memory, scheduling, and connector access, such as Dotz, Grokbot, or Duet. Those tools have not been tested with this package. See [PORTABILITY.md](PORTABILITY.md).
+
+## Start here
+
+1. Read [MANUAL.md](MANUAL.md) for the human version.
+2. Give [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md) to Muse, or adapt it with [PORTABILITY.md](PORTABILITY.md) for another AI assistant.
+3. Complete the onboarding interview before any scanning starts.
+4. Upload your master resume when your assistant asks for it.
+5. Approve your target roles, location rules, compensation screen, and outreach rules.
+6. Optional: connect a dedicated job-search email account and a private Notion tracker.
+
+## The problem it solves
+
+Most AI job-search setups fail in one of two ways. They either spray applications with weak targeting, or they find roles and forget what happened next.
+
+Job Search OS takes the opposite approach:
+
+- **Verify first.** Job boards are discovery only. A role counts only after the assistant checks the employer's own posting.
+- **Screen honestly.** Remit, seniority, location, compensation, freshness, and exclusions are checked the same way every time.
+- **Name near-misses.** A role that fails exactly one screen is flagged with the failing screen named. You decide pursue or pass.
+- **Track everything.** Applications, rejections, exclusions, seen postings, packages, outreach, and next steps stay in one record.
+- **Close the loop.** Submission is not the finish line. Closeout records the connection check, hiring-manager path, draft or skip, and confirmed send status.
+- **Stay quiet.** Empty scans stay silent. Your attention is reserved for matches, near-misses, replies, rejections, and interview requests.
+
+## What a good digest looks like
+
+```text
+1 genuine match, posted 6 hours ago
+Company: Example Co
+Role: Director, Digital Experience
+Location: Remote US
+Comp: $210K-$260K
+Why it passed: web platform ownership, CMS migration, conversion, analytics
+Next step: approve tailoring or pass
+```
+
+No mystery scores. No recycled roles. No pretending a job-board snippet is verification.
+
+## What your assistant does
+
+- Searches job boards, employer career sites, ATS boards, target companies, and hiring signals.
+- Verifies every promising role on the employer's own careers site before surfacing it.
+- Dedupes against applications, rejections, exclusions, and roles you already passed on.
+- Highlights roles posted in the last 24 hours first.
+- Maintains the applications tracker, rejection list, exclusion list, seen lists, and application packages.
+- Prepares tailored resumes and cover letters only within truthful limits and only for approval.
+- Drafts hiring-manager outreach. You send LinkedIn messages and personal email yourself unless you explicitly authorize a specific send.
+- Builds interview prep packs and follow-up drafts.
+- Verifies scheduled checks actually ran before claiming coverage.
+
+## Safety rails
+
+- Your assistant never applies, contacts a person, or sends a message without the approval rule you set during onboarding.
+- Your assistant never invents resume facts, application answers, employer contact details, or send confirmations.
+- A draft is not a send. Outreach is complete only when send status is confirmed or explicitly marked unconfirmed.
+- Legal agreements, relocation or office commitments, salary negotiation, and unknown form answers are escalated to you.
+- Keep job-search data private. Do not publish your tracker, resume, application answers, or email exports.
+
+## Optional superpowers
+
+The core system works without extra accounts. Two optional connectors make it easier to live with:
+
+- **Dedicated job-search email:** monitor a separate mailbox for application confirmations, rejections, recruiter replies, and interview invites. A separate mailbox is cleaner than connecting a personal inbox.
+- **Notion tracker mirror:** mirror the local applications tracker to a private Notion database so you can scan status, dates, links, and next steps visually. The local tracker remains the source of truth unless you choose otherwise.
+
+See [templates/optional-connectors.md](templates/optional-connectors.md).
+
+## Repository contents
+
+- [MANUAL.md](MANUAL.md): the readable guide for humans.
+- [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md): the Muse setup file and reference implementation.
+- [PORTABILITY.md](PORTABILITY.md): how to adapt the workflow to Dotz, Grokbot, Duet, or another AI assistant.
+- [RESOURCES.md](RESOURCES.md): job-search resources reviewed for incorporation, with links.
+- [templates/](templates/): tracker schema, answer-library template, outreach templates, and optional connector setup notes.
+- [docs/index.html](docs/index.html): a simple informational page for GitHub Pages.
+
+## License
+
+Choose a license before reusing or adapting this material. MIT is a good default if you want friends to reuse and adapt it freely.
