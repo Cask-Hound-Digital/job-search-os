@@ -6,6 +6,8 @@ Job Search OS is an AI agent playbook for people who want leverage in a job hunt
 
 Built and tested with Muse. Designed to adapt to other AI assistants with browsing, files, memory, scheduling, and connector access, such as Dotz, Grokbot, or Duet. Those tools have not been tested with this package. See [PORTABILITY.md](PORTABILITY.md).
 
+A paid Muse account is not required. The reference workflow was built and tested with a free Muse account. Free usage limits can affect how much scanning and drafting your assistant can do in a period; if you hit limits, reduce scan frequency or consider a paid plan.
+
 ## Who this is for
 
 Job Search OS is optimized for tech and marketing roles, especially digital, web, growth, product marketing, GTM, marketing technology, and AI transformation roles. The workflow can be adapted to other roles and industries, but the examples, sources, and screening language lean tech and marketing. For another field, replace the target titles, remit screens, boards and lists, proof points, and interview-prep topics during onboarding.
@@ -85,6 +87,10 @@ See [templates/optional-connectors.md](templates/optional-connectors.md).
 - [docs/index.html](docs/index.html): a simple informational page for GitHub Pages.
 
 ## FAQ
+
+### Do I need a paid Muse account?
+
+No. The reference workflow was built and tested with a free Muse account. A paid plan is not required to use these instructions. Free usage limits can affect scan frequency and drafting volume; if you hit limits, reduce the schedule or consider a paid plan.
 
 ### What job boards does it search?
 
