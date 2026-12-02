@@ -14,6 +14,11 @@ or Duet, but those tools have not been tested with this package. If you
 use another assistant, read `PORTABILITY.md` first and map Muse-specific
 steps to that tool's equivalent features before relying on the setup.
 
+Account note: a paid Muse account is not required. This reference
+workflow was built and tested with a free Muse account. Free usage
+limits can affect scan frequency and drafting volume; if limits are
+reached, reduce the schedule or consider a paid plan.
+
 Scope note: this reference workflow is optimized for tech and marketing
 roles, especially digital, web, growth, product marketing, GTM,
 marketing technology, and AI transformation roles. It can be adapted to
