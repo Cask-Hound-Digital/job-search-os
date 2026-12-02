@@ -8,6 +8,8 @@ Built and tested with Muse. Designed to adapt to other AI assistants with browsi
 
 A paid Muse account is not required. The reference workflow was built and tested with a free Muse account. Free usage limits can affect how much scanning and drafting your assistant can do in a period; if you hit limits, reduce scan frequency or consider a paid plan.
 
+New to Muse? Join at https://muse.ai/join and redeem code `CUDHW0` in Settings within 48 hours of joining. The invite shared with this repo says both people get 1 billion Muse tokens when redemption succeeds; Muse's invite and redemption screens show current eligibility and terms.
+
 ## Who this is for
 
 Job Search OS is optimized for tech and marketing roles, especially digital, web, growth, product marketing, GTM, marketing technology, and AI transformation roles. The workflow can be adapted to other roles and industries, but the examples, sources, and screening language lean tech and marketing. For another field, replace the target titles, remit screens, boards and lists, proof points, and interview-prep topics during onboarding.
@@ -91,6 +93,14 @@ See [templates/optional-connectors.md](templates/optional-connectors.md).
 ### Do I need a paid Muse account?
 
 No. The reference workflow was built and tested with a free Muse account. A paid plan is not required to use these instructions. Free usage limits can affect scan frequency and drafting volume; if you hit limits, reduce the schedule or consider a paid plan.
+
+### I have never used Muse. How do I redeem the invite code?
+
+Join Muse, then redeem code `CUDHW0` within 48 hours. On mobile, use Settings > Redeem token. On the web, use Settings > General > Usage > Redeem invite code when available. Opening the join link alone does not redeem the code; the redemption result confirms whether it was accepted.
+
+### Do I need to give it access to my LinkedIn account?
+
+No. The core workflow works with web search, employer career pages, ATS boards, target-company checks, hiring signals, and your tracker. LinkedIn access can improve discovery of LinkedIn-only jobs and posts and can help identify hiring managers, but it is optional. If you choose to connect LinkedIn or use a logged-in browser, use the assistant's secure sign-in flow and never paste your password in chat. The assistant drafts outreach; you send LinkedIn messages yourself unless you explicitly authorize a specific send through an approved tool.
 
 ### What job boards does it search?
 
