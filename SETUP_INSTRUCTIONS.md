@@ -422,6 +422,14 @@ filled with invented experience.
 **Master resume rule.** The master resume stays untouched. Every
 tailored resume is a per-application copy built from the master.
 
+**Layout rule.** Preserve the uploaded master's layout by default:
+section order, headings, fonts, spacing, and page-count target stay
+the user's unless the user approves a redesign. Do not convert the
+resume to a reference layout. If the uploaded layout fails ATS text
+extraction, show the extraction problem and propose the smallest
+ATS-clean rebuild that preserves the user's content and section order
+as closely as possible. A redesigned master requires user approval.
+
 **Headline rule.** Copy the role title from the posting title field or
 headline. The tailored headline leads with that exact title. A default
 title from the master resume may follow as a second title only if
