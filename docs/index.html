@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Search OS</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f7f4ef; --ink: #1d1a16; --muted: #6b6257; --accent: #b56a2c; --card: #fffaf3; --line: #e4d8c8; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #14100a; --ink: #f4eadc; --muted: #c9b8a3; --accent: #d08a3c; --card: #211a12; --line: #3a2d1f; } }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    main { max-width: 880px; margin: 0 auto; padding: 56px 20px 72px; }
+    .eyebrow { color: var(--accent); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+    h1 { font-size: clamp(38px, 7vw, 72px); line-height: .95; margin: 12px 0 18px; letter-spacing: -.04em; }
+    .lede { font-size: 20px; color: var(--muted); max-width: 720px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 34px 0; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+    .card h2 { margin-top: 0; font-size: 20px; }
+    a { color: var(--accent); font-weight: 700; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0; }
+    .button { display: inline-block; padding: 12px 16px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; }
+    .button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+    code { background: color-mix(in srgb, var(--accent) 14%, transparent); padding: 2px 6px; border-radius: 6px; }
+    footer { color: var(--muted); margin-top: 42px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Job search, with discipline</div>
+    <h1>Job Search OS</h1>
+    <p class="lede">Stop spraying applications. Run the search like a system. Job Search OS helps your AI assistant find roles, verify them on employer sites, track every application, prepare truthful packages, draft outreach, and stay silent when there is nothing worth your time. Built and tested with Muse, designed to adapt to other AI assistants.</p>
+    <div class="actions">
+      <a class="button" href="../SETUP_INSTRUCTIONS.md">Start with setup instructions</a>
+      <a class="button secondary" href="../MANUAL.md">Read the manual</a>
+      <a class="button secondary" href="../RESOURCES.md">See resources</a>
+    </div>
+    <section class="grid">
+      <article class="card">
+        <h2>Verify first</h2>
+        <p>Job boards are discovery only. A role counts only after your assistant checks the employer's own posting, screens remit, seniority, location, and compensation, and dedupes it against your history.</p>
+      </article>
+      <article class="card">
+        <h2>Apply with approval</h2>
+        <p>Your assistant prepares tailored resumes and cover letters within truthful limits. You approve the role and package before anything is submitted.</p>
+      </article>
+      <article class="card">
+        <h2>Close the loop</h2>
+        <p>Every application gets a connection check, a hiring-manager or pointer path, a draft or recorded skip, and confirmed send status. A draft is not a send.</p>
+      </article>
+      <article class="card">
+        <h2>Optional tools</h2>
+        <p>Connect a dedicated job-search mailbox for confirmations and interview invites. Connect Notion if you want a visual tracker. Both are optional.</p>
+      </article>
+    </section>
+    <section class="card">
+      <h2>What a good digest looks like</h2>
+      <p><strong>1 genuine match, posted 6 hours ago.</strong> Director, Digital Experience. Remote US. $210K-$260K. Passed because the role owns the web platform, CMS migration, conversion, and analytics. Next step: approve tailoring or pass.</p>
+      <p>No mystery scores. No recycled roles. No pretending a job-board snippet is verification.</p>
+    </section>
+    <h2>How to use it</h2>
+    <ol>
+      <li>Give your AI assistant <code>SETUP_INSTRUCTIONS.md</code>. If it is not Muse, read <code>PORTABILITY.md</code> first.</li>
+      <li>Complete the onboarding interview and upload your master resume.</li>
+      <li>Approve your screens and outreach rules.</li>
+      <li>Let your assistant run the scheduled checks and report only what matters.</li>
+    </ol>
+    <footer>Built and tested with Muse. Designed to adapt to other AI assistants, not yet tested there. Built for people who want help with the search without giving up judgment, privacy, or truthfulness.</footer>
+  </main>
+</body>
+</html>
