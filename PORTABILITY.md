@@ -4,6 +4,10 @@ Job Search OS was built and tested with Muse. The workflow is designed to be por
 
 Use this file before adapting `SETUP_INSTRUCTIONS.md` to another assistant.
 
+## Role scope
+
+Job Search OS is optimized for tech and marketing roles, especially digital, web, growth, product marketing, GTM, marketing technology, and AI transformation roles. It can be adapted to other roles and industries. Keep the verification, tracking, approval, and closeout rules. Replace the target titles, remit screens, boards and lists, proof points, and interview-prep topics for the user's field.
+
 ## What the assistant needs
 
 The full workflow works best when the assistant can:
