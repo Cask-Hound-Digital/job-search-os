@@ -122,6 +122,10 @@ If Job Search OS saves you time or helps you run a cleaner search, you can suppo
 
 <a href="https://www.buymeacoffee.com/roadrashtx"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48"></a>
 
+New to Muse? You can also support the project by joining Muse with the invite shared here: join at https://muse.ai/join and redeem code `CUDHW0` in Settings within 48 hours of joining. The invite says both people get 1 billion Muse tokens when redemption succeeds; Muse's invite and redemption screens show current eligibility and terms. On mobile, use Settings > Redeem token. On the web, use Settings > General > Usage > Redeem invite code when available.
+
+<a href="https://cask-hound-digital.github.io/job-search-os/#support"><img src="docs/assets/muse-support-poster.jpg" alt="Watch the short Muse support video on the Job Search OS page" width="100%"></a>
+
 ## License
 
 Choose a license before reusing or adapting this material. MIT is a good default if you want friends to reuse and adapt it freely.
