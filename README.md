@@ -85,7 +85,7 @@ See [templates/optional-connectors.md](templates/optional-connectors.md).
 - [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md): the Muse setup file and reference implementation.
 - [PORTABILITY.md](PORTABILITY.md): how to adapt the workflow to Dotz, Grokbot, Duet, or another AI assistant.
 - [RESOURCES.md](RESOURCES.md): job-search resources reviewed for incorporation, with links.
-- [templates/](templates/): tracker schema, answer-library template, outreach templates, and optional connector setup notes.
+- [templates/](templates/): tracker schema, answer-library template, outreach templates, optional resume reformat template, and optional connector setup notes.
 - [docs/index.html](docs/index.html): a simple informational page for GitHub Pages.
 
 ## FAQ
@@ -104,7 +104,7 @@ No. The core workflow works with web search, employer career pages, ATS boards, 
 
 ### Will it change my resume format?
 
-No, not by default. Tailored copies are built from your uploaded master resume and should preserve its layout. If your layout fails ATS text extraction, the assistant should show the problem and propose the smallest ATS-clean rebuild, not silently convert you to someone else's format.
+No, not by default. Tailored copies are built from your uploaded master resume and should preserve its layout. If you want a cleaner senior-leader format, the assistant can optionally reformat into the reference layout in `templates/resume-format.md`, preserving your content and showing you the result first. If your layout fails ATS text extraction, the assistant should show the problem and propose the smallest ATS-clean rebuild, not silently convert you to someone else's format.
 
 ### What job boards does it search?
 
