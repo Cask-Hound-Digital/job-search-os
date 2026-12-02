@@ -1,6 +1,6 @@
 # Job Search Resources Reviewed for Incorporation
 
-Job-search resources Mark asked Milo to review and consume to see what other websites, repos, boards, lists, or tools were doing that could be incorporated into Mark's job-search system.
+Job-search resources reviewed to see what other websites, repos, boards, lists, or tools were doing that could be incorporated into a disciplined AI-assisted job-search system.
 
 ## How to use this list with an AI job agent
 
@@ -8,8 +8,8 @@ Give this file to your AI job agent and ask it to review each linked resource, c
 
 ## Repos and code resources
 
-- **Mark's job search agent repo:** https://github.com/Cask-Hound-Digital/job_search_agent
-  - Used for Otis's ATS sweeps, tailored resume packages, tracker sync, and application package storage patterns. In a single-Muse setup, Muse performs these functions directly.
+- **job_search_agent reference repo:** https://github.com/Cask-Hound-Digital/job_search_agent
+  - Reviewed for ATS sweep, tailored resume package, tracker sync, and application package storage patterns. In a single-assistant setup, the assistant performs these functions directly.
 - **ai-job-search:** https://github.com/ai-job-search-dev/ai-job-search
   - Incorporated: posting-integrity guard for hidden instructions and invisible characters in fetched postings; 60-day stale-application sweep pattern; application answer library and warm-path or hiring-manager check as standard steps.
 - **Mads Lorentzen ai-job-search:** https://github.com/MadsLorentzen/ai-job-search
@@ -54,7 +54,7 @@ Give this file to your AI job agent and ask it to review each linked resource, c
 ## Hiring-signal sources
 
 - **LinkedIn hiring posts:** https://www.linkedin.com/
-  - Used for hiring and "know anyone" post discovery, screened by remit, location, compensation, and seniority, with no outreach unless Mark asks.
+  - Used for hiring and "know anyone" post discovery, screened by remit, location, compensation, and seniority, with no outreach unless the user asks.
 - **X hiring signals:** https://x.com/
   - Used only as a signal source, not as a job board: funding announcements, new CMO or VP Marketing appointments, announced website rebuilds, and digital transformation programs that can precede a posting. Signals are checked against the tracker and watch lists before anything is surfaced.
 
