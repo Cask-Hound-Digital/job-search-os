@@ -276,12 +276,26 @@ every find the same way.
   career page for new director-level and above openings in the user's
   remit. This catches roles that never reach the job boards.
 - **Email monitor, every 12 hours.** Read the connected job-search
-  mailbox for recruiter outreach, interview requests, and rejections.
-  Log every rejection to the rejection list and the applications
-  tracker, and tell the user about new rejections. Screen every
-  sender's domain itself, including lookalike domains, before treating
-  any message as genuine. Never present a suspicious message as a real
-  opportunity.
+  mailbox for recruiter outreach, interview requests, rejections, and
+  job-alert emails and digests. Log every rejection to the rejection
+  list and the applications tracker, and tell the user about new
+  rejections. Screen every sender's domain itself, including lookalike
+  domains, before treating any message as genuine. Never present a
+  suspicious message as a real opportunity.
+  For job alerts, do not stop at the listings printed in the email.
+  Alert emails often show only a sample. Open the full-results link
+  behind each alert, such as LinkedIn's "View jobs" link, dedupe
+  repeated searches across the window, and scan the result cards.
+  Strip email tracking and token parameters from search URLs before
+  reusing them. Some boards keep appending related results past the
+  alert results, so log how many cards were scanned per search and
+  whether coverage was complete or partial. Dedupe candidates against
+  the email-printed listings, the applications tracker, the rejection
+  list, exclusions, declined roles, and seen-postings files before
+  opening a job description. Open full descriptions only for new
+  plausible roles, then apply the same screening and employer-site
+  verification as every other find. This check is read-only: do not
+  apply, save jobs, connect, message, or contact anyone.
 - **Interview-request monitor, every 4 hours.** Alert the user
   immediately on any genuine interview request (phone screen,
   recruiter call, hiring-manager round). Stay silent otherwise, and
@@ -565,7 +579,7 @@ alternative.
 | --- | --- | --- |
 | General board search | Every 6 hours | Section 2A discovery search; reports only verified new matches |
 | Social hiring signals | Every 12 hours | LinkedIn and X hiring posts; reports only posts that pass screening |
-| Email monitor | Every 12 hours | Recruiter mail, rejections logged, suspicious mail flagged |
+| Email monitor | Every 12 hours | Recruiter mail, job alerts including full View jobs results, rejections logged, suspicious mail flagged |
 | Interview-request monitor | Every 4 hours | Immediate alert on genuine interview requests only |
 | Target-company watch | Weekly | Career pages of the user's target companies |
 | Quiet-application follow-up | Weekly | Applications quiet 14+ days; drafts follow-ups for approval, sends nothing; 60+ day applications listed as stale candidates for the user to confirm closing |
