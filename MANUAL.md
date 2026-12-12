@@ -31,7 +31,7 @@ Muse runs discovery in separate lanes so checks are not skipped or duplicated:
 - Employer and ATS checks: company career pages and applicant tracking systems.
 - Named company batches: target companies checked in rotation.
 - Hiring signals: public posts, funding, leadership changes, and other signals that a team may be hiring.
-- Email monitoring: confirmations, rejections, recruiter replies, and interview invites if a mailbox is connected.
+- Email monitoring: confirmations, rejections, recruiter replies, interview invites, and job alerts if a mailbox is connected. For alerts, Muse checks the full results behind links such as LinkedIn's "View jobs," not only the listings printed in the email.
 - Interview-request monitoring: faster checks for genuine scheduling requests.
 
 Job boards are discovery only. A role is not real for this system until Muse verifies it on the employer's own careers site or ATS posting.
@@ -101,7 +101,7 @@ A dedicated job-search mailbox is recommended if you want email monitoring.
 Good uses:
 
 - Forward application confirmations, rejections, recruiter replies, and interview invites.
-- Let Muse scan for genuine interview requests and status changes.
+- Let Muse scan for genuine interview requests, status changes, and job alerts, including the full results behind each alert.
 - Keep job-search mail separate from personal mail.
 
 Rules:
